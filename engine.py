@@ -53,7 +53,7 @@ def Y(b,m):
  if p==1 and t>=28:p=2
  elif p==3 and t<4:p=4
  n[t]=p;return n
-n=0;B=10000;U={};KI={};HI=[[0]*32 for _ in range(32)]
+n=0;B=6000;U={};KI={};HI=[[0]*32 for _ in range(32)]
 class A(Exception):...
 F=100000
 def Q(b,s,a,z,pl):
